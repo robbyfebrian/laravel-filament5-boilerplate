@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Services;
+
+/**
+ * Base Service — thin domain logic layer.
+ * 
+ * Convention:
+ * - One service per domain aggregate.
+ * - Constructor injection for dependencies (other services, repos, models).
+ * - Methods return arrays or typed objects.
+ * - No HTTP/request awareness — services stay request-agnostic.
+ */
+abstract class BaseService
+{
+    // Shared service patterns can go here (logging, caching, events).
+}

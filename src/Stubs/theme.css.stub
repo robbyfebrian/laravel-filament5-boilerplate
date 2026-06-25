@@ -1,0 +1,321 @@
+@import '../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../app/Filament/**/*';
+@source '../../resources/views/filament/**/*';
+@source '../../vendor/diogogpinto/filament-auth-ui-enhancer/resources/**/*.blade.php';
+
+/* ═══════════════════════════════════════════════
+   DESIGN TOKENS — isi nilai sesuai brand kamu
+   ═══════════════════════════════════════════════ */
+:root {
+    /* ── Warna Brand ── */
+    /* contoh:
+    --color-primary:        rgb(134, 125, 186);
+    --color-secondary:      rgb(139, 210, 207);
+    --color-accent:         #FFEB3B;
+    */
+
+    /* ── Border & Shadow ── */
+    /* --color-border:         rgba(0,0,0,0.1); */
+    /* --color-shadow:         rgba(0,0,0,0.08); */
+
+    /* ── Background ── */
+    /* --bg-body:             #ffffff; */
+    /* --bg-sidebar:          #f8f9fa; */
+}
+
+/* ═══════════════════════════════════════════════
+   1. LAYOUT SHELL — topbar, sidebar, main
+   ═══════════════════════════════════════════════ */
+.fi-topbar {
+    /* height, background, border-bottom, shadow */
+}
+
+.fi-sidebar {
+    /* background, border-right, width, margin */
+}
+
+.fi-sidebar-header {
+    /* padding, border-bottom */
+}
+
+.fi-sidebar-nav {
+    /* padding, gap */
+}
+
+.fi-sidebar-nav-group {
+    /* label styling */
+}
+
+.fi-sidebar-nav-item {
+    /* item background, border-radius, hover */
+}
+
+.fi-sidebar-nav-item-active {
+    /* active state */
+}
+
+.fi-sidebar-item-btn {
+    /* button inside item */
+}
+
+.fi-sidebar-item-icon {
+    /* icon size/color */
+}
+
+.fi-sidebar-item-label {
+    /* font weight, size */
+}
+
+.fi-main {
+    /* content background, padding */
+}
+
+body.fi-body {
+    /* global body: font, background, antialiasing */
+}
+
+/* ═══════════════════════════════════════════════
+   2. CONTAINERS & CARDS
+   ═══════════════════════════════════════════════ */
+.fi-section {
+    /* card wrapper: border, bg, shadow, radius */
+}
+
+.fi-section-header {
+    /* section title bar */
+}
+
+.fi-section-header-heading {
+    /* section title text */
+}
+
+.fi-section-header-description {
+    /* section subtitle */
+}
+
+.fi-card {
+    /* standalone card */
+}
+
+.fi-g-card {
+    /* grid card */
+}
+
+.fi-widget-card {
+    /* dashboard widget card */
+}
+
+.fi-ta-ctn {
+    /* table container */
+}
+
+.fi-modal-window {
+    /* modal dialog */
+}
+
+.fi-dropdown-panel {
+    /* dropdown menu */
+}
+
+/* ═══════════════════════════════════════════════
+   3. FORM & INPUT
+   ═══════════════════════════════════════════════ */
+.fi-input-wrp {
+    /* input wrapper: border, bg, radius */
+}
+
+.fi-input-wrp:focus-within {
+    /* focus state */
+}
+
+.fi-fo-field-label {
+    /* label text */
+}
+
+.fi-fo-fieldwrap input,
+.fi-fo-fieldwrap select,
+.fi-fo-fieldwrap textarea {
+    /* native inputs */
+}
+
+/* ═══════════════════════════════════════════════
+   4. BUTTONS
+   ═══════════════════════════════════════════════ */
+.fi-btn {
+    /* base button: border, shadow, font, radius */
+}
+
+.fi-btn:hover {
+    /* hover state */
+}
+
+.fi-btn:active {
+    /* active/click state */
+}
+
+.fi-color-primary .fi-btn {
+    /* primary color button */
+}
+
+.fi-color-success .fi-btn {
+    /* success/green button */
+}
+
+.fi-color-gray .fi-btn {
+    /* secondary/gray button */
+}
+
+.fi-ac-btn-action {
+    /* action button in header */
+}
+
+.fi-icon-btn {
+    /* icon-only button */
+}
+
+/* ═══════════════════════════════════════════════
+   5. TABLES
+   ═══════════════════════════════════════════════ */
+.fi-ta-table {
+    /* table base */
+}
+
+.fi-ta-header-cell {
+    /* column header */
+}
+
+.fi-ta-row {
+    /* table row */
+}
+
+.fi-ta-row:hover {
+    /* row hover */
+}
+
+.fi-ta-cell {
+    /* cell */
+}
+
+.fi-ta-actions {
+    /* action buttons in row */
+}
+
+.fi-ta-search-field {
+    /* search input */
+}
+
+/* ── Pagination ── */
+.fi-ta-pagination {
+    /* pagination wrapper */
+}
+
+.fi-ta-pagination-item {
+    /* page number button */
+}
+
+.fi-ta-pagination-item.fi-active {
+    /* active page */
+}
+
+/* ═══════════════════════════════════════════════
+   6. BADGES & FILTERS
+   ═══════════════════════════════════════════════ */
+.fi-badge {
+    /* status badge */
+}
+
+.fi-ta-active-filter-indicator {
+    /* active filter pill */
+}
+
+.fi-ta-filter-indicators {
+    /* filter bar */
+}
+
+/* ═══════════════════════════════════════════════
+   7. EMPTY STATE
+   ═══════════════════════════════════════════════ */
+.fi-ta-empty-state {
+    /* empty state wrapper */
+}
+
+.fi-ta-empty-state-icon-bg {
+    /* icon container */
+}
+
+.fi-ta-empty-state-heading {
+    /* "No records" heading */
+}
+
+.fi-ta-empty-state-description {
+    /* "Create one" description */
+}
+
+/* ═══════════════════════════════════════════════
+   8. AUTH / LOGIN
+   ═══════════════════════════════════════════════ */
+.fi-simple-layout {
+    /* login page background */
+}
+
+.fi-simple-main {
+    /* login card */
+}
+
+.fi-simple-header-heading {
+    /* "Sign in" heading */
+}
+
+.fi-simple-header-subheading {
+    /* subtitle */
+}
+
+/* ═══════════════════════════════════════════════
+   9. NOTIFICATIONS (Toast)
+   ═══════════════════════════════════════════════ */
+.fi-toast {
+    /* toast base */
+}
+
+.fi-toast-success {
+    /* success toast */
+}
+
+.fi-toast-danger {
+    /* error toast */
+}
+
+.fi-toast-warning {
+    /* warning toast */
+}
+
+.fi-toast-info {
+    /* info toast */
+}
+
+/* ═══════════════════════════════════════════════
+   10. TYPOGRAPHY & HEADERS
+   ═══════════════════════════════════════════════ */
+.fi-header-heading {
+    /* page title */
+}
+
+.fi-page-simple > header h1 {
+    /* page header in simple layout */
+}
+
+.fi-breadcrumbs {
+    /* breadcrumb nav */
+}
+
+.fi-breadcrumbs a {
+    /* breadcrumb link */
+}
+
+/* ═══════════════════════════════════════════════
+   11. SKELETON / LOADING
+   ═══════════════════════════════════════════════ */
+.fi-skeleton {
+    /* loading placeholder */
+}

@@ -1,0 +1,44 @@
+<?php
+
+namespace App\Services\Example;
+
+/**
+ * ═══════════════════════════════════════════════
+ * Example Domain Service
+ * ═══════════════════════════════════════════════
+ *
+ * Place domain service files in app/Services/{Domain}/
+ * One service class per aggregate / use-case.
+ *
+ * Typical responsibilities:
+ *   - Complex queries (multi-model joins, aggregation)
+ *   - Business rule validation
+ *   - State transitions / workflows
+ *   - Integration with external APIs
+ *
+ * @see AGENTS.md §5  Service Layer conventions.
+ */
+class ExampleService
+{
+    public function __construct(
+        // Inject dependencies via constructor:
+        // private readonly SomeRepository $repo,
+    ) {}
+
+    /**
+     * Describe what this method does.
+     *
+     * @return array<string, mixed>
+     */
+    public function execute(string $input): array
+    {
+        // 1. Validate business rules
+        // 2. Perform domain logic
+        // 3. Return result
+
+        return [
+            'success' => true,
+            'data' => [],
+        ];
+    }
+}

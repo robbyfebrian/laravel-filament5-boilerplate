@@ -1,0 +1,37 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\User;
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $this->call([PermissionSeeder::class]);
+
+        // Super Admin
+        User::create([
+            'name' => 'Super Admin',
+            'email' => 'admin@example.com',
+            'password' => bcrypt('password'),
+            'is_active' => true,
+        ])->assignRole('super_admin');
+
+        // Demo users
+        User::create([
+            'name' => 'Admin',
+            'email' => 'admin2@example.com',
+            'password' => bcrypt('password'),
+            'is_active' => true,
+        ])->assignRole('admin');
+
+        User::create([
+            'name' => 'Editor',
+            'email' => 'editor@example.com',
+            'password' => bcrypt('password'),
+            'is_active' => true,
+        ])->assignRole('editor');
+    }
+}
